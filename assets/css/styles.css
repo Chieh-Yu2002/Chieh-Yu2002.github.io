@@ -178,6 +178,62 @@ img {
 /*==================== SKILLS ====================*/
 
 
+/*==================== WORK EXPERIENCE ====================*/
+.experience__container {
+  gap: var(--mb-2);
+}
+
+.experience__card {
+  padding: var(--mb-1-5);
+  background-color: var(--container-color);
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 16px hsla(var(--hue-color), 8%, 15%, 0.08);
+}
+
+.experience__role {
+  font-size: var(--h3-font-size);
+  margin-bottom: var(--mb-0-5);
+  line-height: 1.35;
+}
+
+.experience__org {
+  font-size: var(--small-font-size);
+  color: var(--text-color);
+  margin-bottom: var(--mb-0-25);
+  line-height: 1.5;
+}
+
+.experience__org a {
+  color: var(--first-color);
+  font-weight: var(--font-medium);
+}
+
+.experience__org a:hover {
+  color: var(--first-color-alt);
+}
+
+.experience__period {
+  font-size: var(--smaller-font-size);
+  color: var(--text-color-light);
+  margin-bottom: var(--mb-1);
+}
+
+.experience__highlights {
+  list-style: disc;
+  padding-left: 1.25rem;
+  color: var(--text-color);
+}
+
+.experience__highlights li {
+  margin-bottom: var(--mb-0-75);
+  line-height: 1.5;
+}
+
+.experience__highlights li:last-child {
+  margin-bottom: 0;
+}
+
+
 /*==================== QUALIFICATION ====================*/
 
 

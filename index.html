@@ -23,6 +23,7 @@
                     <li class="nav__item"><a href="#home" class="nav__link">Home</a></li>
                     <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
                     <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
+                    <li class="nav__item"><a href="#experience" class="nav__link">Experience</a></li>
                     <li class="nav__item"><a href="#portfolio" class="nav__link">Portfolio</a></li>
                     <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
                 </ul>
@@ -81,6 +82,33 @@
                     <h3>Tools</h3>
                     <p>Git/GitHub, Linux, OpenCV, PyTorch</p>
                 </div>
+            </div>
+        </section>
+
+        <!--==================== WORK EXPERIENCE ====================-->
+        <section class="experience section" id="experience">
+            <h2 class="section__title">Work Experience</h2>
+            <span class="section__subtitle">Roles and impact</span>
+            <div class="experience__container container grid">
+                <article class="experience__card">
+                    <h3 class="experience__role">Robotics R&amp;D Engineer — Navigation and System Integration</h3>
+                    <p class="experience__org">Mechatronics Integration Team, <a href="https://tac-dynamics.com/" target="_blank" rel="noopener noreferrer">TAC-Dynamics Company</a></p>
+                    <p class="experience__period">Jun. 2025 – Apr. 2026</p>
+                    <ul class="experience__highlights">
+                        <li>Implemented a <strong>ROS2-based state machine</strong> to coordinate firmware, navigation, and the warehouse control system (WCS), enabling centralized state monitoring and effective robot-level monitoring.</li>
+                        <li>Developed a shelf recognition system by integrating <strong>Canny edge detection</strong> and the <strong>Hough line transform</strong> for structural feature extraction, achieving an object recognition rate of <strong>90%</strong> in warehouse environments.</li>
+                        <li>Developed a LiDAR perception module that increased detection accuracy from <strong>30% to 90%</strong> by combining <strong>Euclidean clustering</strong> for point-cloud segmentation with <strong>RANSAC-based geometric fitting</strong> to robustly identify environmental landmarks.</li>
+                    </ul>
+                </article>
+                <article class="experience__card">
+                    <h3 class="experience__role">Research Intern — Trajectory Planning and Development</h3>
+                    <p class="experience__org">Dept. Automatic Driving Technology, <a href="https://www.itri.org.tw/english/" target="_blank" rel="noopener noreferrer">Industrial Technology Research Institute (ITRI)</a></p>
+                    <p class="experience__period">Dec. 2023 – Dec. 2024</p>
+                    <ul class="experience__highlights">
+                        <li>Applied <strong>methods from the autonomous driving literature</strong> on real-world HD maps with precomputed trajectories to annotate smooth turning waypoints at intersections and roundabouts, increasing similarity between generated and human paths by <strong>60%</strong>.</li>
+                        <li>Implemented an ETL pipeline to collect <strong>3 TB+</strong> real-world human trajectories from autonomous vehicles, and collaborated with the mapping team to visualize the data for efficient trajectory extraction.</li>
+                    </ul>
+                </article>
             </div>
         </section>
 
