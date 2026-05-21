@@ -24,7 +24,7 @@
                     <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
                     <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
                     <li class="nav__item"><a href="#experience" class="nav__link">Experience</a></li>
-                    <li class="nav__item"><a href="#portfolio" class="nav__link">Portfolio</a></li>
+                    <li class="nav__item"><a href="#projects" class="nav__link">Projects</a></li>
                     <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
                 </ul>
             </div>
@@ -36,14 +36,35 @@
         <!--==================== HOME ====================-->
         <section class="home section" id="home">
             <div class="home__container container grid">
-                <div class="home__data">
-                    <h1 class="home__title">Chieh Yu (Aasta) Liu</h1>
-                    <h3 class="home__subtitle">CMU MRSD'28 | Robotics Engineer</h3>
-                    <p class="home__description">
-                        Bridging the gap between cutting-edge autonomy research and reliable, real-world robotic applications.
-                    </p>
-                    <a href="#portfolio" class="button">View Projects</a>
-                    <a href="#contact" class="button button--link">Contact Me</a>
+                <div class="home__content grid">
+                    <div class="home__data">
+                        <h1 class="home__title">Chieh Yu (Aasta) Liu</h1>
+                        <h3 class="home__subtitle">CMU MRSD'28 | Robotics Engineer</h3>
+                        <p class="home__description">
+                            Bridging the gap between cutting-edge autonomy research and reliable, real-world robotic applications.
+                        </p>
+                        <div class="home__buttons">
+                            <a href="#projects" class="button button--flex">View Projects</a>
+                            <a href="#contact" class="button button--flex button--ghost">Contact Me</a>
+                        </div>
+                    </div>
+                    <div class="home__img">
+                        <svg class="home__blob" viewBox="0 0 200 187" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true">
+                            <mask id="home-blob-mask" mask-type="alpha">
+                                <path d="M190.312 36.4879C206.582 62.1187 201.309 102.826 182.328 134.186C163.346 165.547
+                                130.807 187.559 100.226 186.353C69.6454 185.297 41.0228 161.023 21.7403 129.362C2.45775
+                                97.8511 -7.48481 59.1033 6.67581 34.5279C20.9871 10.1032 59.7028 -0.149132 97.9666
+                                0.00163737C136.23 0.303176 174.193 10.857 190.312 36.4879Z"/>
+                            </mask>
+                            <g mask="url(#home-blob-mask)">
+                                <path class="home__blob-fill" d="M190.312 36.4879C206.582 62.1187 201.309 102.826 182.328 134.186C163.346
+                                165.547 130.807 187.559 100.226 186.353C69.6454 185.297 41.0228 161.023 21.7403
+                                129.362C2.45775 97.8511 -7.48481 59.1033 6.67581 34.5279C20.9871 10.1032 59.7028
+                                -0.149132 97.9666 0.00163737C136.23 0.303176 174.193 10.857 190.312 36.4879Z"/>
+                                <image class="home__blob-img" x="-50" y="-90" width="300" height="300" href="assets/img/selfie.png" preserveAspectRatio="xMidYMid slice"/>
+                            </g>
+                        </svg>
+                    </div>
                 </div>
             </div>
         </section>
@@ -53,15 +74,12 @@
             <h2 class="section__title">About Me</h2>
             <span class="section__subtitle">My introduction</span>
         
-            <div class="about__container container grid">
-                <img src="assets/img/IMG_7969.JPG" alt="Portrait of Chieh Yu Liu" class="about__img">
-                <div class="about__data">
-                    <p class="about__description">
-                        I am an incoming MRSD student at Carnegie Mellon University and a Robotics Engineer from Taiwan, deeply passionate about autonomous localization, planning, and intelligent mobility.
-                        With experience spanning autonomous vehicle research and real-world warehouse AMR deployment, I enjoy turning complex algorithms into reliable, field-tested solutions.
-                        My goal is to bridge the gap between cutting-edge research and impactful industrial robotic applications.
-                    </p>
-                </div>
+            <div class="about__container container">
+                <p class="about__description">
+                    I am an incoming MRSD student at Carnegie Mellon University and a Robotics Engineer from Taiwan, deeply passionate about autonomous localization, planning, and intelligent mobility.
+                    With experience spanning autonomous vehicle research and real-world warehouse AMR deployment, I enjoy turning complex algorithms into reliable, field-tested solutions.
+                    My goal is to bridge the gap between cutting-edge research and impactful industrial robotic applications.
+                </p>
             </div>
         </section>
 
@@ -120,38 +138,38 @@
         <section class="services section" id="services">
         </section>
 
-        <!--==================== PORTFOLIO ====================-->
-        <section class="portfolio section" id="portfolio">
-            <h2 class="section__title">Portfolio</h2>
+        <!--==================== PROJECTS ====================-->
+        <section class="projects section" id="projects">
+            <h2 class="section__title">Projects</h2>
             <span class="section__subtitle">Selected research and projects</span>
 
-            <div class="portfolio__container portfolio__container--grid container grid">
-                <article class="portfolio__content portfolio__content--full">
-                    <h4 class="portfolio__title">Annotating Challenging Human-Like Waypoints on HD Maps</h4>
-                    <p class="portfolio__tag">Research</p>
-                    <img src="assets/img/Waypoints.png" alt="Annotating Challenging Human-Like Waypoints on HD Maps" class="portfolio__img" loading="lazy">
-                    <ul class="portfolio__highlights">
+            <div class="projects__container projects__container--grid container grid">
+                <article class="projects__content">
+                    <h4 class="projects__title">Annotating Challenging Human-Like Waypoints on HD Maps</h4>
+                    <p class="projects__tag">Research</p>
+                    <img src="assets/img/Waypoints.png" alt="Annotating Challenging Human-Like Waypoints on HD Maps" class="projects__img" loading="lazy">
+                    <ul class="projects__highlights">
                         <li>Developed a <strong>GNN</strong>-based model to generate human-like waypoints in intersections and roundabouts for self-driving scenarios.</li>
                         <li>Improved waypoint generation accuracy by <strong>20%</strong> by integrating <strong>multi-head attention</strong> and data augmentation.</li>
                         <li>Implemented a data-processing pipeline for trajectory coordinate calibration from the <strong>Waymo Open Motion Dataset</strong> and <strong>INTERACTION Dataset</strong>.</li>
                     </ul>
                 </article>
-                <article class="portfolio__content">
-                    <h4 class="portfolio__title">Radar-Based Localization for Self-Driving Cars</h4>
-                    <p class="portfolio__tag">Project</p>
-                    <p class="portfolio__meta"><a href="https://github.com/Chieh-Yu2002/Radar-Localization" target="_blank" rel="noopener noreferrer">GitHub</a></p>
-                    <img src="assets/img/RadarLocalization.png" alt="Radar and lidar point clouds for NDT and ICP localization visualization" class="portfolio__img" loading="lazy">
-                    <ul class="portfolio__highlights">
+                <article class="projects__content">
+                    <h4 class="projects__title">Radar-Based Localization for Self-Driving Cars</h4>
+                    <p class="projects__tag">Project</p>
+                    <p class="projects__meta"><a href="https://github.com/Chieh-Yu2002/Radar-Localization" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+                    <img src="assets/img/RadarLocalization.png" alt="Radar and lidar point clouds for NDT and ICP localization visualization" class="projects__img" loading="lazy">
+                    <ul class="projects__highlights">
                         <li>Implemented localization via <strong>Normal Distribution Transform (NDT)</strong> and <strong>Iterative Closest Point (ICP)</strong> scan matching between radar and lidar data.</li>
                         <li>Improved localization matching accuracy by <strong>20%</strong> by transforming radar polar images to Cartesian point clouds and filtering noise.</li>
                     </ul>
                 </article>
-                <article class="portfolio__content">
-                    <h4 class="portfolio__title">Radar Object Detection forSelf-Driving Cars</h4>
-                    <p class="portfolio__tag">Project</p>
-                    <p class="portfolio__meta"><a href="https://github.com/Chieh-Yu2002/Radar-Detection" target="_blank" rel="noopener noreferrer">GitHub</a></p>
-                    <img src="assets/img/RadarDetection.png" alt="Radar bird-eye view with YOLOv8 car detections and confidence scores" class="portfolio__img" loading="lazy">
-                    <ul class="portfolio__highlights">
+                <article class="projects__content">
+                    <h4 class="projects__title">Radar Object Detection forSelf-Driving Cars</h4>
+                    <p class="projects__tag">Project</p>
+                    <p class="projects__meta"><a href="https://github.com/Chieh-Yu2002/Radar-Detection" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+                    <img src="assets/img/RadarDetection.png" alt="Radar bird-eye view with YOLOv8 car detections and confidence scores" class="projects__img" loading="lazy">
+                    <ul class="projects__highlights">
                         <li>Trained an object detection model based on <strong>YOLOv8</strong> with radar data collected from autonomous vehicles, achieving <strong>94%</strong> mAP@50.</li>
                         <li>Enhanced detection performance by <strong>30%</strong> through data preprocessing and augmentation.</li>
                     </ul>
